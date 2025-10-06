@@ -1,0 +1,14 @@
+[
+  {
+    "source": "doc1.txt",
+    "text": "Climate change is caused by greenhouse gases."
+  },
+  {
+    "source": "doc2.txt",
+    "text": "Solar energy is a renewable energy source."
+  },
+  {
+    "source": "doc3.txt",
+    "text": "Planting trees helps reduce carbon dioxide levels."
+  }
+]
